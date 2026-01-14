@@ -1,0 +1,53 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  width: 700px;
+  margin: auto;
+  text-align: center;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.mini {
+  border: 1px solid #000;
+  padding: 5px;
+}
+
+.mini img {
+  width: 120px;
+  display: block;
+}
+
+.days, .calendar {
+  display: flex;
+  flex-wrap: wrap;
+  width: 700px;
+}
+
+.days div, .calendar div {
+  width: 90px;
+  border: 1px solid #000;
+  margin: 3px;
+  padding: 8px 0;
+}
+
+.empty {
+  background: #eee;
+  border: none;
+}
+
+.sun {
+  background: #5b9bd5;
+  color: white;
+}
+
+.sat {
+  background: #a9d18e;
+}
